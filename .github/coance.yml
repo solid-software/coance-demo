@@ -1,5 +1,5 @@
 # .github/coance.yml (coance-demo: "Acme Health", telehealth with card payments)
-# Levels are named by what the code is, strictest first. Related standards
+# Levels are named by what the code is, most careful first. Related standards
 # are context in each description, not a claim about the code.
 levels:
   payments:

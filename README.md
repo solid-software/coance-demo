@@ -8,7 +8,7 @@ branch protection.
 
 All names, patients and data in this repository are invented.
 
-| Path             | What it is                         | Review level                                   |
+| Path             | What it is                         | Risk level                                     |
 | ---------------- | ---------------------------------- | ---------------------------------------------- |
 | `lib/payments/`  | Charges and refunds through Stripe | `payments`, 2 approvals, not the author        |
 | `lib/records/`   | Patient health records             | `patient-records`, 2 approvals, not the author |
